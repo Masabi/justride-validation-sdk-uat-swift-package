@@ -28,13 +28,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "JustrideValidationSDK",
-            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/JustrideValidationSDK-ios-UAT/6.70.1/JustrideValidationSDK-ios-UAT-6.70.1.zip",
-            checksum: "e4c8a27c5e3ac6b87bf69a4b734d3775ff7fea90b48a3483dff383a810b58fa2"
+            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/JustrideValidationSDK-ios-UAT/7.2.1/JustrideValidationSDK-ios-UAT-7.2.1.zip",
+            checksum: "7725ccdd646b3ab82f1c4bf4a30b694d8cbd2b04e1b4d650b77d4058dbcc8076"
         ),
         .binaryTarget(
             name: "mbedtls",
-            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/mbedtls-ios/6.70.1/mbedtls-ios-6.70.1.zip",
-            checksum: "dbb7eaf95fb36a4fea8405194e936620d7b7d4a27ea3659f094a00a49431377a"
+            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/mbedtls-ios/7.2.1/mbedtls-ios-7.2.1.zip",
+            checksum: "3c7285efce438c3ff2df9f21a3294517682504dd621266f85dc046874b317e4e"
         )
 
     ]
