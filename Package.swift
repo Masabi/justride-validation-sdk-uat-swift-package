@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "JustrideValidationSDK",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -28,13 +28,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "JustrideValidationSDK",
-            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/JustrideValidationSDK-ios-UAT/7.2.1/JustrideValidationSDK-ios-UAT-7.2.1.zip",
-            checksum: "7725ccdd646b3ab82f1c4bf4a30b694d8cbd2b04e1b4d650b77d4058dbcc8076"
+            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/JustrideValidationSDK-ios-UAT/7.7.0/JustrideValidationSDK-ios-UAT-7.7.0.zip",
+            checksum: "c7d67fca8ecadd1b7b5199e6d86957883875f8078bd687e00c376d491d9ea8dd"
         ),
         .binaryTarget(
             name: "mbedtls",
-            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/mbedtls-ios/7.2.1/mbedtls-ios-7.2.1.zip",
-            checksum: "3c7285efce438c3ff2df9f21a3294517682504dd621266f85dc046874b317e4e"
+            url: "https://val-artifactory.justride.com/artifactory/libs-release-local/com/masabi/validation/mbedtls-ios/7.7.0/mbedtls-ios-7.7.0.zip",
+            checksum: "8ad849f288621e537da3c040c349aa16c8fecbd9c6beed480939ced10a4d8087"
         )
 
     ]
